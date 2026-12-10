@@ -32,7 +32,7 @@ const SELL_SLIPPAGE_BPS = 600;
 const STOP_SLIPPAGE_BPS = 1_500; // getting out of a falling coin matters more than price
 
 const TAKE_PROFIT = 1.15; // +15% estimated net of curve fees
-const STOP_LOSS = 0.90; // -10%
+const STOP_LOSS = 0.93; // -7%: most early-momentum entries that dip this far keep falling
 const TRAIL_ARM = 1.20; // trailing exit arms once up 20%
 const TRAIL_GIVEBACK = 0.90; // ...and fires on a 10% fall from the peak value
 const MAX_HOLD_SLOTS = 600; // ~4 minutes at 400ms slots, then recycle the slot
